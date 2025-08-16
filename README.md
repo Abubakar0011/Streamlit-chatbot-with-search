@@ -37,7 +37,7 @@ src/
 ## Installation
 1. **Clone the repository:**
    ```zsh
-   git clone <repo-url>
+   git clone https://github.com/Abubakar0011/Streamlit-chatbot-with-search.git
    cd Bootcamp_chatbot_agent
    ```
 2. **Create a virtual environment (recommended):**
